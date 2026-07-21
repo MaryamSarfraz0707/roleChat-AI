@@ -130,7 +130,9 @@ st.markdown(
         font-family: 'Inter', sans-serif;
     }
 
-    #MainMenu, footer, header {visibility: hidden;}
+    #MainMenu {visibility: hidden;}
+    footer {visibility: hidden;}
+    header {background: transparent;}
 
     .block-container {
         padding-top: 2.5rem;
